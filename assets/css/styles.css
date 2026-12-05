@@ -1052,7 +1052,8 @@ body.dark-theme {
     right: 0;
   }
   .home__social-link {
-    color: var(--first-color);
+    /* color: var(--first-color); */
+	color: var(--title-color);
   }
   .home__button {
     justify-self: flex-start;
